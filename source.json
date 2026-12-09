@@ -16,6 +16,15 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v0.2.1/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 13499112,
+          "localizedDescription": "Keeps you signed in when the app reopens, reconnects your saved private gateway, and remembers your Nexus invitation."
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "3",
           "date": "2026-12-09",
