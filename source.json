@@ -10,11 +10,20 @@
       "name": "Nexus OS",
       "bundleIdentifier": "app.projectnexus.nos",
       "developerName": "Project Nexus",
-      "subtitle": "ATLAS chats and the shared Nexus roster",
-      "localizedDescription": "Continue your Nexus OS agent chats from iPhone, iPad or Duo. Sign in and connect your private NOS gateway. Try Preview lets you try the adaptive layout with sample data.",
+      "subtitle": "The NOS workspace on iPhone, iPad and Duo",
+      "localizedDescription": "Open your NOS chats, agents, menus, Vault and interactive Nexus town through a compatible private gateway. Sign in with your existing NOS account and connect your own gateway.",
       "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/icon.png",
       "tintColor": "#E5BD74",
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v0.2.0/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 13494326,
+          "localizedDescription": "Gold launcher artwork with a dark icon, plus support for the shared NOS workspace and interactive Nexus town on compatible private gateways."
+        },
         {
           "version": "0.1.1",
           "buildVersion": "2",

@@ -10,7 +10,7 @@ In AltStore Classic, open **Sources**, tap **+** and add the [Nexus OS source](h
 
 ## First launch
 
-**Try preview** opens sample ATLAS chats and the Nexus team roster. **Sign in to Nexus OS** uses your existing account. Connect your own private NOS gateway to open your main chats. The gateway that holds those chats needs to be online. In **Nexus**, enter your personal team invitation to read the shared agent roster.
+**Try preview** opens sample ATLAS chats and the Nexus team roster. **Sign in to Nexus OS** uses your existing account. Connect your own private NOS gateway to open your main chats. The gateway that holds those chats needs to be online. For the full mobile workspace, connect to a private gateway with mobile workspace support. In **Nexus → Team**, enter your personal team invitation once for this device. Older gateways open the existing Chats and Nexus roster.
 
 The chat roster and conversation sit side by side on wider screens. The active chat and typed draft stay in place when the layout changes.
 
