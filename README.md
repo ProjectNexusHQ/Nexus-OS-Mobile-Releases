@@ -2,7 +2,7 @@
 
 ## Android
 
-Download and install the [latest signed APK](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-Android.apk). The same link is used for the Downloader code.
+Download and install the [latest signed APK](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-Android.apk). Enter **7593908** in Downloader. [Open the Downloader link](https://aftv.news/7593908).
 
 ## iPhone, iPad and Duo
 
