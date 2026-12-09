@@ -14,4 +14,4 @@ In AltStore Classic, open **Sources**, tap **+** and add the [Nexus OS source](h
 
 The chat roster and conversation sit side by side on wider screens. The active chat and typed draft stay in place when the layout changes.
 
-[Download release and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/tag/mobile-v0.1.0)
+[Download release and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)

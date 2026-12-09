@@ -16,6 +16,15 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v0.1.1/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 11206181,
+          "localizedDescription": "Fixes Nexus roster access for invitations linked to an existing NOS account."
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-09",
