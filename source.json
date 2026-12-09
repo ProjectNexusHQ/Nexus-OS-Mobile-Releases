@@ -1,0 +1,37 @@
+{
+  "name": "Nexus OS Mobile",
+  "identifier": "app.projectnexus.nos.source",
+  "subtitle": "Nexus OS for iPhone and iPad",
+  "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/icon.png",
+  "website": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases",
+  "tintColor": "#E5BD74",
+  "apps": [
+    {
+      "name": "Nexus OS",
+      "bundleIdentifier": "app.projectnexus.nos",
+      "developerName": "Project Nexus",
+      "subtitle": "ATLAS chats and the shared Nexus roster",
+      "localizedDescription": "Continue your Nexus OS agent chats from iPhone, iPad or Duo. Sign in and connect your private NOS gateway. Try Preview lets you try the adaptive layout with sample data.",
+      "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/icon.png",
+      "tintColor": "#E5BD74",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v0.1.0/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 11206033,
+          "localizedDescription": "First mobile preview with adaptive chats and a shared Nexus roster."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Allow NexusOS to access your Face ID biometric data."
+        }
+      }
+    }
+  ],
+  "news": []
+}
