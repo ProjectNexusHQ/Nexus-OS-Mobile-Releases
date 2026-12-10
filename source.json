@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "2.2.1",
+          "buildVersion": "11",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v2.2.1/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20805174,
+          "sha256": "62c13fd87a4bd41977a376bf06b957b42217b78bda919592df290961ce108b8f",
+          "localizedDescription": "Open Patch Notes from Account, customise your chat accent and text size per agent, and see live agent activity."
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "10",
           "date": "2026-12-11",
