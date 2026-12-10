@@ -10,8 +10,10 @@ In AltStore Classic, open **Sources**, tap **+** and add the [Nexus OS source](h
 
 ## First launch
 
-**Try preview** opens sample ATLAS chats and the Nexus team roster. **Sign in to Nexus OS** uses your existing account. Connect your own private NOS gateway to open your main chats. The gateway that holds those chats needs to be online. For the full mobile workspace, connect to a private gateway with mobile workspace support. In **Nexus → Team**, enter your personal team invitation once for this device. Older gateways open the existing Chats and Nexus roster.
+Nexus OS Mobile 2.2.0 uses the [Windows 2.2.0 release](https://github.com/ProjectNexusHQ/Nexus-OS/releases/tag/desktop-v2.2.0) as its baseline. **Try Preview** opens the bundled Nexus town and sample chats. Sign in with your existing Nexus OS account to open the shared Bounty Board. In **Nexus → Team**, enter your personal invitation once.
 
-The chat roster and conversation sit side by side on wider screens. The active chat and typed draft stay in place when the layout changes.
+Use **Account → Desktop Chats** to link your own private desktop for the same agent conversations. A reachable link opens your default agent’s main chat at startup. Keep your private connection on when you use those chats. The Nexus map, The Lab, and on-device files open directly in the mobile app.
+
+**Account → Version & Updates** shows the installed mobile version, its Windows baseline and patch notes.
 
 [Download release and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)

@@ -11,10 +11,20 @@
       "bundleIdentifier": "app.projectnexus.nos",
       "developerName": "Project Nexus",
       "subtitle": "The NOS workspace on iPhone, iPad and Duo",
-      "localizedDescription": "Open your NOS chats, agents, menus, Vault and interactive Nexus town through a compatible private gateway. Sign in with your existing NOS account and connect your own gateway.",
+      "localizedDescription": "Use Nexus town, Bounty Board, The Lab and local files in Nexus OS on your iPhone or iPad. Sign in with your existing NOS account and link Desktop Chats if you want to continue your desktop conversations.",
       "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/icon.png",
       "tintColor": "#E5BD74",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "10",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v2.2.0/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20800158,
+          "sha256": "64473c413cb7330e8f7e49c1c3c96b8d87ead3c9ad5e0363e60a6f79c6fe760f",
+          "localizedDescription": "Matches the Windows 2.2.0 baseline with an independent mobile workspace, live desktop chat sync, shared Team Status, Bounty Board Inbox, and mobile patch notes."
+        },
         {
           "version": "0.2.1",
           "buildVersion": "4",
