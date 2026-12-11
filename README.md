@@ -1,19 +1,48 @@
 # Nexus OS Mobile
 
-## Android
+Install Nexus OS on iPhone, iPad, or Android. The mobile app includes its own Nexus map, account settings, The Lab, and on-device files. Link Desktop Chats if you want to continue conversations from Windows.
 
-Download and install the [latest signed APK](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-Android.apk). Enter **7593908** in Downloader. [Open the Downloader link](https://aftv.news/7593908).
+[Mobile Latest](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest) · [iPhone and iPad](#install-on-iphone-or-ipad) · [Android](#install-on-android) · [Sign in](#sign-in-and-set-up-your-workspace)
 
-## iPhone, iPad and Duo
+## Install on iPhone or iPad
 
-In AltStore Classic, open **Sources**, tap **+** and add the [Nexus OS source](https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/source.json). Select **Nexus OS** to install the app.
+Use iOS or iPadOS 16.4 or later.
 
-## First launch
+1. Set up **AltStore Classic** on your device if you do not already have it. Follow AltStore’s setup steps for your computer. [Windows setup](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows) · [Mac setup](https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos)
+2. Open **AltStore Classic → Sources → +** and add the Nexus OS source URL below.
 
-Nexus OS Mobile 1.0.0 uses the [Windows 2.2.4 release](https://github.com/ProjectNexusHQ/Nexus-OS/releases/tag/desktop-v2.2.4) as its baseline. **Try Preview** opens the bundled Nexus town and sample chats. Sign in with your existing Nexus OS account to open the shared Bounty Board. In **Nexus → Team**, enter your personal invitation once.
+   ~~~text
+   https://raw.githubusercontent.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/main/source.json
+   ~~~
 
-Use **Account → Desktop Chats** to link your own private desktop for the same agent conversations. A reachable link opens your default agent’s main chat at startup. Keep your private connection on when you use those chats. The Nexus map, The Lab, and on-device files open directly in the mobile app.
+3. Open the Nexus OS source, select **Nexus OS**, and install it. Complete any signing prompts in AltStore and then open **Nexus OS** from your Home Screen.
+4. For updates, use **AltStore Classic → My Apps**. Use **Refresh All** when AltStore shows that your installed apps are due for a refresh. [AltStore Classic help](https://faq.altstore.io/altstore-classic/your-altstore)
 
-**Account → Version & Updates** shows the installed mobile version and its Windows baseline. **Account → Patch Notes** opens the full mobile release history. **Personal Appearance** saves your own theme, colours and profile on this device.
+If you were given the IPA directly, save it to **Files**, then use **AltStore Classic → My Apps → +** and select it. Add the source for future updates. [IPA and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)
 
-[Download release and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)
+## Install on Android
+
+Use a 64-bit Android phone or tablet running Android 7.0 or later.
+
+1. Download **Nexus-OS-Android.apk** on your Android phone or tablet. If you use Downloader, enter **7593908** to reach the same APK. [Latest signed APK](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-Android.apk) · [Downloader link](https://aftv.news/7593908)
+2. Open the downloaded APK. If Android asks, allow installs from the browser, file manager, or Downloader app that opened the file, then return to the installer and tap **Install**.
+3. Open **Nexus OS** from your app list. For an update, install the latest signed APK over your existing copy.
+
+## Sign in and set up your workspace
+
+1. Open **Nexus OS**, select **Sign In to Nexus OS**, and enter your existing NOS email and password. Choose **Remember me** on your own device to save your sign-in. Use **Forget saved sign-in** when you want to clear it.
+2. To look around before signing in, select **Try Preview** for the bundled town and sample chats.
+3. After signing in, open **Nexus → Team**, enter your personal Nexus invitation, and tap **Load roster**. Your invitation is saved on the device. Use **Share Status** to choose whether to share your status and see teammates who share theirs.
+4. Open **Bounty Board** to review Inbox or work on team Ideas and Quests. To share skill instructions, open **More → Skill Tree → Team Skills → Add Skill**.
+5. Open **More → Account & Updates** to see your mobile version and Windows baseline, open **Patch Notes**, or change **Personal Appearance**. Mobile has its own version number. Use the same menu to check the version you have installed.
+
+## Link your existing Windows chats
+
+1. Get the private HTTPS address and pairing token for your own Windows NOS chat connection from the person who set it up.
+2. Connect to the private network that address uses, such as Tailscale, and make sure your Windows NOS connection is running.
+3. On mobile, open **More → Account & Updates → Desktop Chats**. Enter the address and token, then choose **Link Desktop Chats**.
+4. Open **Chats** and pick an existing agent conversation. If the private connection drops, reconnect it and reopen or refresh the chat. The Nexus map, local files, and The Lab can open from the app without Desktop Chats.
+
+## Windows and Local Preview
+
+Use the Windows NOS guide for desktop installation, the Local Preview build, and the team release review. The Windows repository requires Project Nexus GitHub access. [Nexus OS Windows guide](https://github.com/ProjectNexusHQ/Nexus-OS#readme)
