@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "13",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.0.0/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20820560,
+          "sha256": "27228f2c581f2dc72c2ff5027cf01f64812d6da4758b00613ac721d013a38617",
+          "localizedDescription": "Mobile starts its own release numbering and adds Team Skills and Patch Notes controls."
+        },
+        {
           "version": "2.2.3",
           "buildVersion": "12",
           "date": "2026-12-11",

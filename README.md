@@ -10,7 +10,7 @@ In AltStore Classic, open **Sources**, tap **+** and add the [Nexus OS source](h
 
 ## First launch
 
-Nexus OS Mobile 2.2.3 uses the [Windows 2.2.3 release](https://github.com/ProjectNexusHQ/Nexus-OS/releases/tag/desktop-v2.2.3) as its baseline. **Try Preview** opens the bundled Nexus town and sample chats. Sign in with your existing Nexus OS account to open the shared Bounty Board. In **Nexus → Team**, enter your personal invitation once.
+Nexus OS Mobile 1.0.0 uses the [Windows 2.2.4 release](https://github.com/ProjectNexusHQ/Nexus-OS/releases/tag/desktop-v2.2.4) as its baseline. **Try Preview** opens the bundled Nexus town and sample chats. Sign in with your existing Nexus OS account to open the shared Bounty Board. In **Nexus → Team**, enter your personal invitation once.
 
 Use **Account → Desktop Chats** to link your own private desktop for the same agent conversations. A reachable link opens your default agent’s main chat at startup. Keep your private connection on when you use those chats. The Nexus map, The Lab, and on-device files open directly in the mobile app.
 
