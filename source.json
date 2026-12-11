@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "2.2.3",
+          "buildVersion": "12",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v2.2.3/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20825474,
+          "sha256": "dcb111464df9427e5ac2ee1704508b443f78d84cfb57da713bdc1c93842fcf0d",
+          "localizedDescription": "Remember your sign-in, customise your account appearance, and expand older mobile patch notes from Account."
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "11",
           "date": "2026-12-11",
