@@ -6,6 +6,8 @@ Install Nexus OS on iPhone, iPad, or Android. The mobile app includes its own Ne
 
 <a name="iphone-ipad-and-duo"></a>
 
+Mobile 1.1.0 uses the signed Desktop 2.3.0 baseline. Version & Updates shows both versions.
+
 ## Install on iPhone or iPad
 
 Use iOS or iPadOS 16.4 or later.
@@ -40,7 +42,7 @@ Use a 64-bit Android phone or tablet running Android 7.0 or later.
 2. To look around before signing in, select **Try Preview** for the bundled town and sample chats.
 3. After signing in, open **Nexus → Team**, enter your personal Nexus invitation, and tap **Load roster**. Your invitation is saved on the device. Use **Share Status** to choose whether to share your status and see teammates who share theirs.
 4. Open **Bounty Board** to review Inbox or work on team Ideas and Quests. To share skill instructions, open **More → Skill Tree → Team Skills → Add Skill**.
-5. Open **More → Account & Updates**. **Version & Updates** shows the installed mobile version and its Windows baseline. Open **Patch Notes** for the version history or **Personal Appearance** for your display name, photo, logo, theme and colours on this device.
+5. Open **More → Account & Updates**. **Version & Updates** shows the installed mobile version and its Windows baseline. Open **Patch Notes** for the version history or **Personal Appearance** for your name, photo and logo. Choose, create or copy a theme with its own colours and logo font.
 
 ## Link your existing Windows chats
 
@@ -49,6 +51,8 @@ Use a 64-bit Android phone or tablet running Android 7.0 or later.
 3. On mobile, open **More → Account & Updates → Desktop Chats**. Enter the address and token, then choose **Link Desktop Chats**.
 4. Open **Chats** and select an existing agent conversation. Use **Show Startup Chat Cover** in **More → Account & Updates** to choose whether you see the cover when opening your default chat.
 5. If the private connection drops, reconnect it and reopen or refresh the chat. The Nexus map, local files, and The Lab also work on their own. Select **Disconnect Chats** under **Desktop Chats** to disconnect the link.
+
+Tap the usage ring next to Account to view Codex quota from your linked desktop.
 
 ## Use files and The Lab
 

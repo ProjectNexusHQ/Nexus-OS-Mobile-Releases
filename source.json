@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "14",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.0/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20833704,
+          "sha256": "b00587ccc0716aa11a6fe322cba7bcf6c60c3f985105bd9e480d62d33e6046e6",
+          "localizedDescription": "Based on Desktop 2.3.0. Adds custom themes, branded update checks and live Codex usage with linked desktop chats."
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "13",
           "date": "2026-12-11",
