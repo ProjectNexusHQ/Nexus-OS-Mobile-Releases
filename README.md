@@ -46,3 +46,5 @@ Use a 64-bit Android phone or tablet running Android 7.0 or later.
 ## Windows and Local Preview
 
 Use the Windows NOS guide for desktop installation, the Local Preview build, and the team release review. The Windows repository requires Project Nexus GitHub access. [Nexus OS Windows guide](https://github.com/ProjectNexusHQ/Nexus-OS#readme)
+
+Release maintainers can follow the paired iOS and Android publishing steps in the private team guide. [Mobile release guide](https://github.com/ProjectNexusHQ/Nexus-OS/blob/main/docs/development.md#release-a-mobile-update)
