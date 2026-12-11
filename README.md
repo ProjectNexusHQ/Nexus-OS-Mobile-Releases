@@ -2,7 +2,7 @@
 
 Install Nexus OS on iPhone, iPad, or Android. The mobile app includes its own Nexus map, account settings, The Lab, and on-device files. Link Desktop Chats if you want to continue conversations from Windows.
 
-[Mobile Latest](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest) · [iPhone and iPad](#install-on-iphone-or-ipad) · [Android](#install-on-android) · [Sign in](#sign-in-and-set-up-your-workspace)
+[Download Android APK](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-Android.apk) · [Download iPhone and iPad IPA](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-iOS.ipa) · [AltStore setup](#install-on-iphone-or-ipad) · [Mobile Latest](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)
 
 ## Install on iPhone or iPad
 
@@ -18,7 +18,7 @@ Use iOS or iPadOS 16.4 or later.
 3. Open the Nexus OS source, select **Nexus OS**, and install it. Complete any signing prompts in AltStore and then open **Nexus OS** from your Home Screen.
 4. For updates, use **AltStore Classic → My Apps**. Use **Refresh All** when AltStore shows that your installed apps are due for a refresh. [AltStore Classic help](https://faq.altstore.io/altstore-classic/your-altstore)
 
-If you were given the IPA directly, save it to **Files**, then use **AltStore Classic → My Apps → +** and select it. Add the source for future updates. [IPA and checksums](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest)
+To install from a file, download the IPA to **Files**, then use **AltStore Classic → My Apps → +** and select it. Add the source to get future updates in AltStore. [Download the latest IPA](https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/latest/download/Nexus-OS-iOS.ipa)
 
 ## Install on Android
 
