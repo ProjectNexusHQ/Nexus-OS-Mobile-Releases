@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "16",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.2/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20838622,
+          "sha256": "5bfa6bc961746eb00f5afe15e542e9c547946cf944c50c326b8d1a93333cb8d0",
+          "localizedDescription": "Back sits next to the page heading. The Nexus OS logo returns to its original position."
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "15",
           "date": "2026-12-12",
