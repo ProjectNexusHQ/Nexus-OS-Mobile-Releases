@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.4",
+          "buildVersion": "18",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.4/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21184633,
+          "sha256": "9415e3a587333490e134d766638c198fcb5bee5929ffbbb0f09b39f64736b583",
+          "localizedDescription": "Find Team Skills by description or a misspelled title. See suggestions and matching excerpts as you type, then refresh your linked Obsidian vault on return."
+        },
+        {
           "version": "1.1.3",
           "buildVersion": "17",
           "date": "2026-12-12",
