@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.5",
+          "buildVersion": "19",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.5/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21186469,
+          "sha256": "866140d5f74223354eafc185285cc0bc6d589fc61ccbf4b1bb640a93455ab2bf",
+          "localizedDescription": "See who wrote a Team Skills guide. Nexus OS shows the author above the note and saves the same credit in the original Obsidian Markdown."
+        },
+        {
           "version": "1.1.4",
           "buildVersion": "18",
           "date": "2026-12-12",
