@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "15",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.1/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 20837987,
+          "sha256": "bef40ba7894277b5f57d6cc0ab5257c6e1ff2f04fce0e4e14c5711aea08af861",
+          "localizedDescription": "Team Skills scrolls through long guides. Swipe across guides to move between them, and swipe from the screen edges to go back or forward."
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "14",
           "date": "2026-12-11",
