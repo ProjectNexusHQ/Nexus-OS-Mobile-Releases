@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.7",
+          "buildVersion": "21",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.7/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21187969,
+          "sha256": "33dcc806ca9942e9187e80d66334c457e3b740dad90116e861a5eb70a0702bfd",
+          "localizedDescription": "Open Bug Report from Account to read the Team Skills template and copy its AI prompt."
+        },
+        {
           "version": "1.1.6",
           "buildVersion": "20",
           "date": "2026-12-13",
