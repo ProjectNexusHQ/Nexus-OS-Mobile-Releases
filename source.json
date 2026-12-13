@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.9",
+          "buildVersion": "24",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.9/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21203991,
+          "sha256": "a7e1f87ae4f1a552985c31f8ab6eac9b4c3f2854262cd017293dd2c69baa647e",
+          "localizedDescription": "Copy the AI walkthrough from Team Skills, open the worked bug report example, and review device builds in Bounty Board."
+        },
+        {
           "version": "1.1.8",
           "buildVersion": "23",
           "date": "2026-12-13",
