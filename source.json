@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.11",
+          "buildVersion": "26",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.11/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21225268,
+          "sha256": "0ee23a74dc228eeb546ed34d19f719b1b1b33e948a3f5c9ed3fc1b76337c572c",
+          "localizedDescription": "Bounty Board saves ideas, activity, build reviews, and bug reports in the linked Obsidian vault."
+        },
+        {
           "version": "1.1.10",
           "buildVersion": "25",
           "date": "2026-12-13",
