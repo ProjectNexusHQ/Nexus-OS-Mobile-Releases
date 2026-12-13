@@ -16,6 +16,16 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
+          "version": "1.1.10",
+          "buildVersion": "25",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.10/Nexus-OS-iOS.ipa",
+          "minOSVersion": "16.4",
+          "size": 21208200,
+          "sha256": "ffa23b169e40445b430321735bbcb31c646e721b56213a1942f230419b4d2232",
+          "localizedDescription": "Start Here spans the full Team Skills row. The Filter menu includes creator, topic and sort choices."
+        },
+        {
           "version": "1.1.9",
           "buildVersion": "24",
           "date": "2026-12-13",
