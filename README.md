@@ -6,7 +6,7 @@ Install Nexus OS on iPhone, iPad, or Android. The mobile app includes its own Ne
 
 <a name="iphone-ipad-and-duo"></a>
 
-Mobile follows the Windows feature baseline and has its own version number. Open **Account → Version & Updates** to see both versions on your device.
+Mobile follows the Windows feature baseline and has its own version number. Open **Account → Version & Updates** to see both versions on your device. Use Mobile Latest for the current install files and **Patch Notes** for earlier changes.
 
 ## Install on iPhone or iPad
 
