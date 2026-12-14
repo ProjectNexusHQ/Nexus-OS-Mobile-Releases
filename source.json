@@ -16,134 +16,14 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
-          "version": "1.1.11",
-          "buildVersion": "26",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.11/Nexus-OS-iOS.ipa",
+          "version": "1.1.12",
+          "buildVersion": "27",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.12/Nexus-OS-iOS.ipa",
           "minOSVersion": "16.4",
-          "size": 21225268,
-          "sha256": "0ee23a74dc228eeb546ed34d19f719b1b1b33e948a3f5c9ed3fc1b76337c572c",
-          "localizedDescription": "Bounty Board saves ideas, activity, build reviews, and bug reports in the linked Obsidian vault."
-        },
-        {
-          "version": "1.1.10",
-          "buildVersion": "25",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.10/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21208200,
-          "sha256": "ffa23b169e40445b430321735bbcb31c646e721b56213a1942f230419b4d2232",
-          "localizedDescription": "Start Here spans the full Team Skills row. The Filter menu includes creator, topic and sort choices."
-        },
-        {
-          "version": "1.1.9",
-          "buildVersion": "24",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.9/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21203991,
-          "sha256": "a7e1f87ae4f1a552985c31f8ab6eac9b4c3f2854262cd017293dd2c69baa647e",
-          "localizedDescription": "Copy the AI walkthrough from Team Skills, open the worked bug report example, and review device builds in Bounty Board."
-        },
-        {
-          "version": "1.1.8",
-          "buildVersion": "23",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.8/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21198577,
-          "sha256": "3bed9562dec20fa52ab593908f475bf9bac3a36d68b17754e3155dceee52ec8e",
-          "localizedDescription": "Use the mobile update popup with the signed Android APK or AltStore Classic, and submit bug reports from Account."
-        },
-        {
-          "version": "1.1.7",
-          "buildVersion": "21",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.7/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21187969,
-          "sha256": "33dcc806ca9942e9187e80d66334c457e3b740dad90116e861a5eb70a0702bfd",
-          "localizedDescription": "Open Bug Report from Account to read the Team Skills template and copy its AI prompt."
-        },
-        {
-          "version": "1.1.6",
-          "buildVersion": "20",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.6/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21187013,
-          "sha256": "5ecdea2272b8561ad9c4bfdd12088d472cfabdab0966dcf85e94ceed9995f279",
-          "localizedDescription": "Nexus OS Mobile 1.1.6 includes a sign-in and session restore fix for Android."
-        },
-        {
-          "version": "1.1.5",
-          "buildVersion": "19",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.5/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21186469,
-          "sha256": "866140d5f74223354eafc185285cc0bc6d589fc61ccbf4b1bb640a93455ab2bf",
-          "localizedDescription": "See who wrote a Team Skills guide. Nexus OS shows the author above the note and saves the same credit in the original Obsidian Markdown."
-        },
-        {
-          "version": "1.1.4",
-          "buildVersion": "18",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.4/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21184633,
-          "sha256": "9415e3a587333490e134d766638c198fcb5bee5929ffbbb0f09b39f64736b583",
-          "localizedDescription": "Find Team Skills by description or a misspelled title. See suggestions and matching excerpts as you type, then refresh your linked Obsidian vault on return."
-        },
-        {
-          "version": "1.1.3",
-          "buildVersion": "17",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.3/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 21173812,
-          "sha256": "16a83142bb4c32735e082e8e57f3f5cd4feca1e76add2b4a8481cd192264a103",
-          "localizedDescription": "Connect your Obsidian vault for shared Team Skills. Browse project build groups and more of your linked desktop workspace."
-        },
-        {
-          "version": "1.1.2",
-          "buildVersion": "16",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.2/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 20838622,
-          "sha256": "5bfa6bc961746eb00f5afe15e542e9c547946cf944c50c326b8d1a93333cb8d0",
-          "localizedDescription": "Back sits next to the page heading. The Nexus OS logo returns to its original position."
-        },
-        {
-          "version": "1.1.1",
-          "buildVersion": "15",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.1/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 20837987,
-          "sha256": "bef40ba7894277b5f57d6cc0ab5257c6e1ff2f04fce0e4e14c5711aea08af861",
-          "localizedDescription": "Team Skills scrolls through long guides. Swipe across guides to move between them, and swipe from the screen edges to go back or forward."
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "14",
-          "date": "2026-12-11",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.0/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 20833704,
-          "sha256": "b00587ccc0716aa11a6fe322cba7bcf6c60c3f985105bd9e480d62d33e6046e6",
-          "localizedDescription": "Based on Desktop 2.3.0. Adds custom themes, branded update checks and live Codex usage with linked desktop chats."
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "13",
-          "date": "2026-12-11",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.0.0/Nexus-OS-iOS.ipa",
-          "minOSVersion": "16.4",
-          "size": 20820560,
-          "sha256": "27228f2c581f2dc72c2ff5027cf01f64812d6da4758b00613ac721d013a38617",
-          "localizedDescription": "Mobile starts its own release numbering and adds Team Skills and Patch Notes controls."
+          "size": 21229065,
+          "sha256": "38ffde37671f6ff203fa42440798e4dbbdbca9a71155817152e775e8ffde3ec2",
+          "localizedDescription": "Use editable follow-up suggestions in chat and keep your shared board and Team Skills connected to Obsidian."
         }
       ],
       "appPermissions": {
