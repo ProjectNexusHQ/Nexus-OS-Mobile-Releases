@@ -16,14 +16,14 @@
       "tintColor": "#E5BD74",
       "versions": [
         {
-          "version": "1.1.12",
-          "buildVersion": "27",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.12/Nexus-OS-iOS.ipa",
+          "version": "1.1.13",
+          "buildVersion": "28",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Nexus-OS-Mobile-Releases/releases/download/mobile-v1.1.13/Nexus-OS-iOS.ipa",
           "minOSVersion": "16.4",
-          "size": 21229065,
-          "sha256": "38ffde37671f6ff203fa42440798e4dbbdbca9a71155817152e775e8ffde3ec2",
-          "localizedDescription": "Use editable follow-up suggestions in chat and keep your shared board and Team Skills connected to Obsidian."
+          "size": 21233349,
+          "sha256": "324cc0ca5c0abe8ca917aeab8109b9092a66f2fac6452ae0c01fee06ff28a370",
+          "localizedDescription": "Nexus OS Mobile 1.1.13 follows Windows 2.3.16."
         }
       ],
       "appPermissions": {
